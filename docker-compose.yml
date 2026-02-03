@@ -13,3 +13,4 @@ services:
       - PORT=7860
       - SUB_PATH=b31a16b5-3098-4628-8f04-b5ab1e312b33
       - NAME=node-xx1sud
+      - DOMAIN=test1-z970.onrender.com
