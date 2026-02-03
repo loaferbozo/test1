@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    container_name: node-xx1sud
+    restart: always
+    ports:
+      - "7860:7860"
+    environment:
+      - NODE_ENV=production
+      - UUID=b31a16b5-3098-4628-8f04-b5ab1e312b33
+      - AUTO_ACCESS=true
+      - PORT=7860
+      - SUB_PATH=b31a16b5-3098-4628-8f04-b5ab1e312b33
+      - NAME=node-xx1sud
